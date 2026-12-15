@@ -26,7 +26,8 @@ ADDR_S   = '경기도 안산시 상록구 장화1길 56, 103호'
 TEL      = '010-2758-0655'
 EMAIL    = 'mot2256@naver.com'
 REPO     = 'brizymedia/baro-event'
-HOME     = 'https://brizymedia.github.io/baro-event'
+HOME     = 'https://www.xn--ok0bx6qu3cus0b.com'
+HOME_SHOW = 'www.바로기획.com'          # 서류 화면에 보이는 주소(한글 도메인). HOME 은 퓨니코드라 그대로 보이면 읽기 어렵다
 CODE_PRE = 'BR-'                                    # 계약 번호 앞글자
 BLOG     = 'https://blog.naver.com/mot2256789'
 
@@ -35,7 +36,7 @@ CONTRACT_URL = 'https://script.google.com/macros/s/AKfycby2Eo9fIIHFNkwLs89IrsIAo
 GALLERY_URL  = 'https://script.google.com/macros/s/AKfycbzYVe-C3O0Nu_3WysH4A7qmK7jp6fNQpzJoPmcGiHgPrJoIQ2wbd5L91VumgVG2OOS08A/exec'   # 비밀번호는 서버 속성에만
 
 LOGO_FILE = 'assets/img/logo-mark.svg'              # 머리글에 쓰는 네모 마크
-MAIL_LOGO = 'https://brizymedia.github.io/baro-event/assets/img/logo-h-white.png'   # 메일 머리(어두운 바탕용 가로 로고)
+MAIL_LOGO = 'https://www.xn--ok0bx6qu3cus0b.com/assets/img/logo-h-white.png'   # 메일 머리(어두운 바탕용 가로 로고)
 STAMP     = 'assets/img/stamp-baro.png'             # 대표 인감(투명 PNG). 파일이 없으면 「(인)」 자리만
 
 # 색: 큰길이벤트 주황 → 이 회사 색 (앞 = 큰길 원래 색, 뒤 = 이 회사 색)
@@ -193,8 +194,8 @@ def common():
         ('주식회사 브리지미디어', NAME),
         ('큰길이벤트기획', NAME),
         ('[큰길이벤트]', '[' + NAME + ']'),
-        ('큰길이벤트.com/quote.html', HOME.replace('https://', '') + '/quote.html'),
-        ('큰길이벤트.com', HOME.replace('https://', '')),
+        ('큰길이벤트.com/quote.html', HOME_SHOW + '/quote.html'),
+        ('큰길이벤트.com', HOME_SHOW),
         ('김동길', CEO),
         ('813-81-02252', BIZNO),
         ("corp:'204611-0065269'", "corp:''"),

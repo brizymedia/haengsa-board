@@ -212,7 +212,7 @@ ${더넣기}
 
   const 꼬리 = `<footer class="foot">
   <div>${BRAND} · 대표 김선호 · 경기도 안산시 상록구 장화1길 56, 103호 (사동) · <a href="tel:${TEL}">${TEL}</a> · mot2256@naver.com · 상담 오전 8시 ~ 저녁 8시</div>
-  <div style="margin-top:8px;"><a href="/">홈</a> · <a href="/blog/">블로그</a> · <a href="/stories/index.html">행사 이야기</a> · <a href="/areas/index.html">운영 지역</a> · <a href="/portfolio.html">현장 사진</a> · <a href="/quote.html">자동 견적서</a> · <a href="/contact.html">견적 문의</a></div>
+  <div style="margin-top:8px;"><a href="/">홈</a> · <a href="/blog/">블로그</a> · <a href="/stories/index.html">행사 이야기</a> · <a href="/areas/index.html">운영 지역</a> · <a href="/portfolio.html">현장 사진</a> · <a href="/quote.html">자동 견적서</a> · <a href="/contact.html">견적 문의</a> · <a href="/privacy.html">개인정보처리방침</a></div>
   <div style="margin-top:8px;">COPYRIGHT © ${new Date().getFullYear()} ${BRAND}. ALL RIGHTS RESERVED.</div>
 </footer>
 </body>

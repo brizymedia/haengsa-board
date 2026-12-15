@@ -88,3 +88,5 @@ cd /home/user/haengsa-board/homepages/baro && python3 -m http.server 8902
 2. 갤러리 서버 새로 만들기(`apps-script/gallery`, 속성 UPLOAD_PW · GITHUB_TOKEN(baro-event Contents 쓰기) · GITHUB_REPO=brizymedia/baro-event) → 웹앱 주소를 upload.html 첫 화면 「처음 한 번만 설정」에 넣고, 대표님께 비밀번호와 함께 전달.
 3. 계약 서버 새로 만들기(`apps-script/contract`, 서명본은 mot2256 + gilauto325 로) → 주소를 `tools/port_docs.py` BARO_CONTRACT 에 넣고 다시 돌려 배포. 없을 때도 계약서 작성 · 인쇄 · 서명 통보 메일은 됨.
 - 대표님 인감 이미지(투명 PNG) 받으면 `assets/img/stamp-baro.png`.
+
+- 2026-12-15 대표 주소를 www.바로기획.com(https://www.xn--ok0bx6qu3cus0b.com)으로 바꾸고 개인정보처리방침(privacy.html, 본문 tools/privacy.py)을 추가 — 공개 레포 baro-event 2934592 와 같다.

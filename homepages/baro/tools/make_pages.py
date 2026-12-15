@@ -10,7 +10,7 @@
 import os, re, html, json, datetime
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = 'https://brizymedia.github.io/baro-event/'
+BASE = 'https://www.xn--ok0bx6qu3cus0b.com/'
 BLOG = 'https://blog.naver.com/mot2256789/'
 E = html.escape
 
@@ -194,14 +194,20 @@ def fix_same_folder(path_prefix):
             open(p, 'w', encoding='utf-8', newline='\n').write(s)
 
 
+def privacy_page():
+    """개인정보처리방침 — 본문은 tools/privacy.py"""
+    import privacy
+    return page('privacy.html', privacy.TITLE, privacy.DESC, privacy.MAIN, depth=0)
+
+
 def sitemap(extra):
     today = datetime.date.today().isoformat()
-    pages = ['', 'about.html', 'service.html', 'portfolio.html', 'notice.html', 'contact.html', 'quote.html']
+    pages = ['', 'about.html', 'service.html', 'portfolio.html', 'notice.html', 'contact.html', 'quote.html', 'privacy.html']
     urls = [BASE + p for p in pages] + extra
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join('  <url><loc>' + u + '</loc><lastmod>' + today + '</lastmod></url>\n' for u in urls) + '</urlset>\n'
     open(os.path.join(SITE, 'sitemap.xml'), 'w', encoding='utf-8', newline='\n').write(xml)
 
 
 if __name__ == '__main__':
-    a = story_pages(); b = area_pages(); fix_same_folder(None); sitemap(a + b)
+    a = story_pages(); b = area_pages(); fix_same_folder(None); privacy_page(); sitemap(a + b)
     print('행사 이야기', len(a), '· 지역', len(b), '· sitemap.xml 갱신')

@@ -1,4 +1,4 @@
-# 전용 도메인을 연결하면 그때부터 쓰인다(지금 주소 brizymedia.github.io/baro-event/ 아래에서는 검색 로봇이 읽지 않음).
+# 전용 도메인을 연결하면 그때부터 쓰인다(지금 주소 www.바로기획.com/ 아래에서는 검색 로봇이 읽지 않음).
 # 도메인이 정해지면 아래 Sitemap 주소도 새 도메인으로 바꿀 것.
 User-agent: *
 Allow: /
@@ -8,4 +8,4 @@ Disallow: /upload.html
 Disallow: /schedule.html
 Disallow: /office.html
 
-Sitemap: https://brizymedia.github.io/baro-event/sitemap.xml
+Sitemap: https://www.xn--ok0bx6qu3cus0b.com/sitemap.xml

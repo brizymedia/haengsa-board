@@ -17,13 +17,13 @@
 - 화성시 봉선축제 기획 · 연출, 경기도 생활대축전 화성시 입장식 퍼레이드, 서울특별시 한강 쿨 페스티벌 등
 
 ## 주요 페이지
-- [회사소개](https://brizymedia.github.io/baro-event/about.html): 인사말 · 회사 개요 · 행사 실적 2005~2025
-- [하는 일](https://brizymedia.github.io/baro-event/service.html): 행사 종류와 장비 · 섭외
-- [현장사진](https://brizymedia.github.io/baro-event/portfolio.html)
-- [행사 이야기](https://brizymedia.github.io/baro-event/stories/index.html): 행사별 준비 기록
-- [운영 지역](https://brizymedia.github.io/baro-event/areas/index.html): 지역별 이동 시간과 그 지역 행사
-- [자동 견적서](https://brizymedia.github.io/baro-event/quote.html)
-- [견적 문의](https://brizymedia.github.io/baro-event/contact.html)
+- [회사소개](https://www.xn--ok0bx6qu3cus0b.com/about.html): 인사말 · 회사 개요 · 행사 실적 2005~2025
+- [하는 일](https://www.xn--ok0bx6qu3cus0b.com/service.html): 행사 종류와 장비 · 섭외
+- [현장사진](https://www.xn--ok0bx6qu3cus0b.com/portfolio.html)
+- [행사 이야기](https://www.xn--ok0bx6qu3cus0b.com/stories/index.html): 행사별 준비 기록
+- [운영 지역](https://www.xn--ok0bx6qu3cus0b.com/areas/index.html): 지역별 이동 시간과 그 지역 행사
+- [자동 견적서](https://www.xn--ok0bx6qu3cus0b.com/quote.html)
+- [견적 문의](https://www.xn--ok0bx6qu3cus0b.com/contact.html)
 - [네이버 블로그](https://blog.naver.com/mot2256789): 행사 준비 팁과 현장 기록
 
 ## 블로그 (행사 준비 정보, 지역별)

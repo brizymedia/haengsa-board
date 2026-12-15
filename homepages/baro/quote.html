@@ -364,7 +364,7 @@
   <h2>견적서는 담당자 확인 뒤에 보내드립니다</h2>
   <p>화면의 <b>「이 견적으로 문의 보내기」</b> 를 눌러 주시면<br>
      현장 여건을 확인하고 <b>확정 견적서</b>를 메일로 보내드립니다.</p>
-  <p style="margin-top:8mm;">바로기획 · <b>010-2758-0655</b> · brizymedia.github.io/baro-event</p>
+  <p style="margin-top:8mm;">바로기획 · <b>010-2758-0655</b> · www.바로기획.com</p>
 </div>
 
 <div class="noise-overlay"></div>
@@ -526,7 +526,7 @@
           <div><span class="lbl">사업자번호</span><b>174-22-00074</b></div>
           <div><span class="lbl">연락처</span><b>010-2758-0655</b></div>
           <div><span class="lbl">이메일</span><b>mot2256@naver.com</b></div>
-          <div><span class="lbl">홈페이지</span><b>brizymedia.github.io/baro-event</b></div>
+          <div><span class="lbl">홈페이지</span><b>www.바로기획.com</b></div>
         </div>
         <div class="party">
           <div style="font-size:.7rem;letter-spacing:.16em;color:#E3C57E;font-weight:700;margin-bottom:.35rem;">수요자</div>
@@ -1186,7 +1186,7 @@ function 견적HTML() {
   // 메일 본문은 다른 PC에서 열리므로 직인은 절대 주소로 (상대경로는 안 보임)
   const 직인 = location.origin.startsWith('http')
     ? location.origin + location.pathname.replace(/[^/]*$/, '') + 'assets/img/stamp-baro.png'
-    : 'https://brizymedia.github.io/baro-event/assets/img/stamp-baro.png';
+    : 'https://www.xn--ok0bx6qu3cus0b.com/assets/img/stamp-baro.png';
 
   const 항목행 = rows.map((r, i) => {
     const 금액 = r.price === null ? null : (+r.qty || 0) * (+r.days || 0) * (+r.price || 0);
@@ -1229,7 +1229,7 @@ function 견적HTML() {
   <tr><td style="background:#111827;padding:18px 24px;">
     <table cellpadding="0" cellspacing="0" border="0" width="100%"><tr>
       <td style="font-size:0;">
-        <img src="https://brizymedia.github.io/baro-event/assets/img/logo-h-white.png" height="32" alt="바로기획" style="vertical-align:middle;">
+        <img src="https://www.xn--ok0bx6qu3cus0b.com/assets/img/logo-h-white.png" height="32" alt="바로기획" style="vertical-align:middle;">
       </td>
       <td align="right" style="font-size:11.5px;color:#9ca3af;white-space:nowrap;">체육대회 · 축제 · 음향 · 무대</td>
     </tr></table>
@@ -1259,7 +1259,7 @@ function 견적HTML() {
             ${정보칸('사업자', '174-22-00074')}
             ${정보칸('연락처', '010-2758-0655')}
             ${정보칸('이메일', 'mot2256@naver.com')}
-            ${정보칸('홈페이지', 'brizymedia.github.io/baro-event')}
+            ${정보칸('홈페이지', 'www.바로기획.com')}
           </td>
         </tr></table>
       </td>
