@@ -125,7 +125,7 @@ CATALOG = """const CATALOG = [
 # 사진 올리기 — 사진 칸(현장 갤러리 페이지 분류). slug 는 assets/app.js WORKS 의 c 값 · 갤러리 필터와 같게
 UPLOAD_CATS = """const 갤러리항목 = [
   { slug: 'school', name: '학교행사',
-    desc: '초 · 중 · 고 운동회 · 체육대회와 수학여행 레크리에이션 현장입니다. 대표 MC 이현호가 직접 진행했습니다.' },
+    desc: '초 · 중 · 고 운동회 · 체육대회와 수학여행 레크리에이션 현장입니다. 대표 MC 이현호가 상담부터 함께했습니다.' },
   { slug: 'corp',   name: '기업 · 단체 워크숍',
     desc: '기업 체육대회 · 워크숍 · 연합 워크숍 · 기념식 현장입니다. 참가자 모두가 함께하는 프로그램으로 진행했습니다.' },
   { slug: 'fest',   name: '지역축제',
@@ -304,6 +304,9 @@ def quote_extra(s):
     s = re.sub(r'<title>[^<]*</title>', '<title>' + QUOTE_TITLE + '</title>', s, count=1)
     s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="' + QUOTE_DESC + '">', s, count=1)
     # 손님용 견적서는 검색에 나와도 되지만, 관리자 화면 주소가 같아 큰길이벤트처럼 noindex 를 두지 않는다
+    # 대표 주소 — ?admin=1 · 견적 코드가 붙은 주소가 따로 색인되지 않게 (2026-12-15)
+    if 'rel="canonical"' not in s:
+        s = s.replace('<meta name="robots"', '<link rel="canonical" href="' + HOME.rstrip('/') + '/quote.html">\n<meta name="robots"', 1)
     return s
 
 
